@@ -11,7 +11,10 @@ A small Unreal Engine project with a custom Blueprint node, **Execute Command**.
 
 At compile time the node replaces itself with ordinary Blueprint nodes (`UK2Node::ExpandNode`).
 
-It goes with a video tutorial about K2 nodes. The video is in Arabic (Egyptian); the code and the text on screen are in English.
+## Tutorial
+
+- **Video (Arabic):** [Extending Unreal Blueprints with Custom K2 Nodes](https://youtu.be/wngDelXhSuY). The code and the text on screen are in English.
+- **Written tutorial (English):** [Epic Developer Community](https://dev.epicgames.com/community/learning/tutorials/PW0dR/unreal-engine-extending-unreal-blueprints-with-custom-k2-nodes)
 
 ## Requirements
 
